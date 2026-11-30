@@ -1,21 +1,20 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://vaypng.vercel.app/bein-sport-1.png" group-title="beIN CONNECT",BEİN SPORTS 1
-https://ladyboy.yedektv.cfd//hls/bein1.m3u8
-#EXTINF:-1 tvg-logo="https://vaypng.vercel.app/bein-sport-2.png" group-title="beIN CONNECT",BEİN SPORTS 2
-https://ladyboy.yedektv.cfd//bein2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://vaypng.vercel.app/bein-sport-3.png"group-title="beIN CONNECT",BEİN SPORTS 3
-https://ladyboy.yedektv.cfd//bein3/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://vaypng.vercel.app/bein-sport-4.png"group-title="beIN CONNECT",BEİN SPORTS 4
-https://ladyboy.yedektv.cfd//bein4/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://vaypng.vercel.app/bein-sport-5.png"group-title="beIN CONNECT",BEİN SPORTS 5
-https://ladyboy.yedektv.cfd//bein5/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://vaypng.vercel.app/bein-sport-1-max.png"group-title="beIN CONNECT",BEIN SPORTS MAX 1
-https://ladyboy.yedektv.cfd//beinmax1/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://vaypng.vercel.app/bein-sport-2-max.png"group-title="beIN CONNECT",BEIN SPORTS MAX 2
-https://ladyboy.yedektv.cfd//beinmax2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://vaypng.vercel.app/s-sport.png" group-title="S Sport Plus",S SPORT
-https://ladyboy.yedektv.cfd//s-sport/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://vaypng.vercel.app/s-sport-2.png" group-title="S Sport Plus",S SPORT 2
-https://ladyboy.yedektv.cfd//s-sport2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/Derbi_logo.jpg" group-title="Canlı Derbi",CANLI DERBİ
-https://vaypng.vercel.app/a.m3u
+#EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/bein-sport-1.png" group-title="beIN CONNECT",BEİN SPORTS 1
+https://css.d6e3ess4e065k2.help//hls/arda.m3u8
+#EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/bein-sport-2.png" group-title="beIN CONNECT",BEİN SPORTS 2
+https://css.d6e3ess4e065k2.help//b2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/bein-sport-3.png"group-title="beIN CONNECT",BEİN SPORTS 3
+https://css.d6e3ess4e065k2.help//b3/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/bein-sport-4.png"group-title="beIN CONNECT",BEİN SPORTS 4
+https://css.d6e3ess4e065k2.help//b4/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/bein-sport-5.png"group-title="beIN CONNECT",BEİN SPORTS 5
+https://css.d6e3ess4e065k2.help//b5/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/bein-sport-1-max.png"group-title="beIN CONNECT",BEIN SPORTS MAX 1
+https://css.d6e3ess4e065k2.help//bm1/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/bein-sport-2-max.png"group-title="beIN CONNECT",BEIN SPORTS MAX 2
+https://css.d6e3ess4e065k2.help//bm2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/s-sport.png" group-title="S Sport Plus",S SPORT
+https://css.d6e3ess4e065k2.help//ss/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/s-sport-2.png" group-title="S Sport Plus",S SPORT 2
+https://css.d6e3ess4e065k2.help//ss2/tracks-v1a1/mono.m3u8
+
