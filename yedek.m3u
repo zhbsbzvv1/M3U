@@ -1,20 +1,20 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/bein-sport-1.png" group-title="beIN CONNECT",BEİN SPORTS 1
-https://css.d6e3ess4e065k2.help//hls/arda.m3u8
+https://ds.s6e1tss9e06100.help//hls/arda.m3u8
 #EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/bein-sport-2.png" group-title="beIN CONNECT",BEİN SPORTS 2
-https://css.d6e3ess4e065k2.help//b2/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//b2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/bein-sport-3.png"group-title="beIN CONNECT",BEİN SPORTS 3
-https://css.d6e3ess4e065k2.help//b3/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//b3/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/bein-sport-4.png"group-title="beIN CONNECT",BEİN SPORTS 4
-https://css.d6e3ess4e065k2.help//b4/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//b4/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/bein-sport-5.png"group-title="beIN CONNECT",BEİN SPORTS 5
-https://css.d6e3ess4e065k2.help//b5/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//b5/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/bein-sport-1-max.png"group-title="beIN CONNECT",BEIN SPORTS MAX 1
-https://css.d6e3ess4e065k2.help//bm1/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//bm1/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/bein-sport-2-max.png"group-title="beIN CONNECT",BEIN SPORTS MAX 2
-https://css.d6e3ess4e065k2.help//bm2/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//bm2/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/s-sport.png" group-title="S Sport Plus",S SPORT
-https://css.d6e3ess4e065k2.help//ss/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//ss/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://zhbsbzvv1.github.io/M3U/images/s-sport-2.png" group-title="S Sport Plus",S SPORT 2
-https://css.d6e3ess4e065k2.help//ss2/tracks-v1a1/mono.m3u8
+https://ds.s6e1tss9e06100.help//ss2/tracks-v1a1/mono.m3u8
 
